@@ -1,0 +1,8 @@
+# Assets folder
+
+Place your image assets here. The following images are referenced in pubspec.yaml:
+
+- logo.png
+- addvehicle.png
+
+You can copy these files from the BCWStaff/assets/images folder or add your own custom images.
